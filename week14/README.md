@@ -4,13 +4,14 @@
 
 ### PCA Plot
 
-/home/laurenmags/work/week14/results/pca.png
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/529742a9-04ee-4161-b661-f4033c95efe4" />
+
 
 This PCA plot displays quite a strong separation along the PC1 axis, showing a large difference between the groups on that spectrum, but there is not much difference between the groups for the PC2 axis.
 
 ### Heatmap
 
-/home/laurenmags/work/week14/results/heatmap.png
+<img width="450" height="375" alt="image" src="https://github.com/user-attachments/assets/b5801a47-56d3-4da5-bbc5-4f335d990440" />
 
 The heatmap I generated from the data looks like it has decently strong trends, but most points only have a z-score of roughly 1 or -1, with only one point having a z-score of a little more than 2. While this does still suggest trends, and there isn't too much intermingling of colors, it shows that they arent starkly different. 
 
